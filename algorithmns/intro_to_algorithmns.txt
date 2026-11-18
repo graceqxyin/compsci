@@ -1,0 +1,80 @@
+What problems do algorithms solve
+- simple step by step recipes, use them by following instructions
+- thus perfect for computers
+
+- face recognition
+- looks for 4 abstract patterns associated with a face
+
+- be the last one to take the chili from 13 chocolates
+
+- Euclid's algorithms for finding greatest common divisor
+- can be modelled geometrically as tiling a floor with the biggest possible square tile
+
+- search engine for WWW (google's page rank)
+- not a search algorithms but a ranking algorithms
+- finds most relevant/most important
+- looks at incoming links to a webpage, then looks at how important those pages are
+- computes importance of each page since it's based on the importance of linked pages
+
+COMPUTER-TAILORED ALGORITHMNS
+- sorting algorithms
+- data is broken up into pieces, sorting algorithms piece the data back in order 
+- bubble sort (not very good at large data)
+- von Neumann's sorting algorithm (worked monatomic bomb too) known as merge sort
+- merge sort: divide and conquer, much faster than bubble sort with larger databases
+
+- matching algorithms (inline dating)
+- better than humans at matching, longer resulting marriages
+- "stable marriage problem" also seen in university matching
+- ts a Nobel prize winning algorithms, gale-shapely algorithms
+- one side gets their first pick, then whichever is most popular picks their top
+- the rejects go to their second choice, now the one with multiple choice picks their best choice
+- one side of proposers, one side of rejecters
+- kidney exchange matching algorithms in UK
+
+- Rubik's cube solving
+
+- come up with a solution, easy to check problems
+- solvable by efficient algorithms, who just need to get to the solution quickly
+- sudoku
+- traveling salesman problems (nearest city)
+- bees can find a sufficient enough route 
+
+- order of aircraft take off
+- mediums are grouped together, large ones are grouped together
+- large ones take off last
+- planes destination (north/south) is also taken into account
+- algorithm works backwards, from take off time (goes through taxi, moving, etc)
+- TSAT is recommended pushback time
+- no flight delays, no engines idling (fuel saving)
+
+- must be correct
+- must run quickly
+
+- some problems cannot be solved
+- dross (similar to checkers), can only be solved by going through every single possibility
+- cannot be efficiently solved
+- uses brute force algorithms, goes through every possible route
+
+- self-updating algorithmns
+- 
+
+- decision tree: a game of 20 questions for each pixel
+- too many pixels to write, so algorithm writes itself through machine learning
+- black box 
+
+- algorithms changes when someone interacts with it
+- e.g. film recommendation
+
+- online grocery store warehouse
+- directs packets/products to go to trucks
+- includes forecasting algorithm for customer demand
+- control system algorithm manages traffic of products
+- routing algorithms routes the vans
+- machine tunes itself
+
+
+
+
+
+For visuals see paper note
