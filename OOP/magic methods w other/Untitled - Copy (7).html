@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=PT+Mono&display=swap');
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    font-size: 14pt;
+    color: #2d3142;
+    background: #f4f7fb;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 32px;
+    line-height: 1.7;
+  }
+
+  .page-header {
+    background: linear-gradient(135deg, #597eaa 0%, #7ea8d4 100%);
+    border-radius: 14px;
+    padding: 8px 12px;
+    margin-bottom: 24px;
+    color: white;
+    box-shadow: 0 4px 20px rgba(89,126,170,0.25);
+  }
+
+  .page-header h1 {
+    margin: 0;
+    font-size: 18pt;
+    font-weight: 800;
+    color: white;
+  }
+
+  .example-card {
+    border-radius: 14px;
+    padding: 20px 26px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 12px rgba(45,49,66,0.07);
+    border-left: 5px solid #597eaa;
+    transition: box-shadow 0.2s ease;
+  }
+
+  .example-card:hover {
+    box-shadow: 0 4px 20px rgba(89,126,170,0.15);
+  }
+
+  .example-badge {
+    display: inline-block;
+    background: #597eaa;
+    color: white;
+    font-size: 10pt;
+    font-weight: 800;
+    border-radius: 8px;
+    padding: 3px 12px;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  .example-subheader {
+    font-size: 13pt;
+    font-weight: 800;
+    color: #2d3142;
+    margin-bottom: 8px;
+  }
+
+  .example-card p {
+    margin: 0 0 12px 0;
+  }
+
+  .example-card p:last-child {
+    margin-bottom: 0;
+  }
+
+  .code-block-wrap {
+    margin: 12px 0 4px 0;
+  }
+
+  .code-block-label {
+    display: inline-block;
+    font-size: 9pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    padding: 3px 10px;
+    border-radius: 6px 6px 0 0;
+    margin-bottom: -1px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .code-block-label.reference {
+    background: #eaf1f8;
+    color: #597eaa;
+    border: 1px solid #c8dcea;
+    border-bottom: none;
+  }
+
+  .code-block-label.step {
+    background: #597eaa;
+    color: white;
+  }
+
+  pre.code-block {
+    background: #eaf1f8;
+    color: #1e3a52;
+    font-family: 'PT Mono', monospace;
+    font-size: 11pt;
+    border-radius: 0 10px 10px 10px;
+    padding: 16px 20px;
+    margin: 0;
+    overflow-x: auto;
+    line-height: 1.6;
+    box-shadow: inset 0 1px 4px rgba(89,126,170,0.1);
+    border: 1px solid #c8dcea;
+    white-space: pre-wrap;
+  }
+
+  code.inline {
+    background: #ddeaf5;
+    color: #2d5f8a;
+    font-family: 'PT Mono', monospace;
+    font-size: 10.5pt;
+    padding: 2px 7px;
+    border-radius: 5px;
+  }
+</style>
+</head><body><div class="page-header">
+<h1>magic methods</h1>
+</div>
+<div class="example-card" style="border-left-color: #597eaa; background: #ffffff;">
+<div class="example-badge" style="background: #597eaa;">class colour</div>
+<div class="example-subheader"><a href="colour_starter_code.zip" target="_blank" rel="noopener">DOWNLOAD STARTER CODE HERE</a></div>
+<ul>
+<li>Create three instance attributes (red, green, blue) that hold the individual red, green, blue values for a provided colour.&nbsp;<br>Each R, G, B value must always be in the range of 0 - 255 (inclusive)<br><br></li>
+<li>Code the following instance functions<br>red( ) <br>green( ) <br>blue( ) <br>Each return the respective instance values<br><br></li>
+<li>Code the following magic methods<br>__str__( ) return a string representation of the instance example (125, 34, 77) <br>__repr__( ) return the object representation <br><br>__add__( ) return a new Colour object where R, G &amp; B values of self and other have been added respectively <br><br>__sub__( ) return a new Colour object where R, G, B values of self and other have been subtracted respectively <br><br>__eq__( ) return Boolean based on self and other having the same R, G, B values <br>__lt__() based on saturation values</li>
+</ul>
+</div>
+<div class="example-card" style="border-left-color: #46a661; background: #f2fbf5;">
+<div class="example-badge" style="background: #46a661;">recipe</div>
+<div class="example-subheader"><a href="recipe_student_information.zip" target="_blank" rel="noopener">DOWNLOAD STARTER CODE HERE</a></div>
+<p>Code the following:</p>
+<ul>
+<li>__str__ <br>return name plus ingredients&nbsp;<br><br></li>
+<li>__contains__ <br>return example 'onion' in ingredients&nbsp;<br><br></li>
+<li>__iter__ loop over the steps <br><br></li>
+<li>__getitem__ <br>return value at provided index <br><br></li>
+<li>__len__<br><br></li>
+<li>__isub__<br>remove ingredient from recipe and return self<br><br></li>
+<li>__sub__ <br>remove ingredient from recipe and return NEW recipe<br>HINT ... use a_list.copy() to ensure new recipe doesn't share a pointer to old recipe ingredient list.</li>
+</ul>
+</div></body></html>

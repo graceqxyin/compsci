@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=PT+Mono&display=swap');
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    font-size: 14pt;
+    color: #2d3142;
+    background: #f4f7fb;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 32px;
+    line-height: 1.7;
+  }
+
+  .page-header {
+    background: linear-gradient(135deg, #597eaa 0%, #7ea8d4 100%);
+    border-radius: 14px;
+    padding: 8px 12px;
+    margin-bottom: 24px;
+    color: white;
+    box-shadow: 0 4px 20px rgba(89,126,170,0.25);
+  }
+
+  .page-header h1 {
+    margin: 0;
+    font-size: 18pt;
+    font-weight: 800;
+    color: white;
+  }
+
+  .example-card {
+    border-radius: 14px;
+    padding: 20px 26px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 12px rgba(45,49,66,0.07);
+    border-left: 5px solid #597eaa;
+    transition: box-shadow 0.2s ease;
+  }
+
+  .example-card:hover {
+    box-shadow: 0 4px 20px rgba(89,126,170,0.15);
+  }
+
+  .example-badge {
+    display: inline-block;
+    background: #597eaa;
+    color: white;
+    font-size: 10pt;
+    font-weight: 800;
+    border-radius: 8px;
+    padding: 3px 12px;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  .example-subheader {
+    font-size: 13pt;
+    font-weight: 800;
+    color: #2d3142;
+    margin-bottom: 8px;
+  }
+
+  .example-card p {
+    margin: 0 0 12px 0;
+  }
+
+  .example-card p:last-child {
+    margin-bottom: 0;
+  }
+
+  .code-block-wrap {
+    margin: 12px 0 4px 0;
+  }
+
+  .code-block-label {
+    display: inline-block;
+    font-size: 9pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    padding: 3px 10px;
+    border-radius: 6px 6px 0 0;
+    margin-bottom: -1px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .code-block-label.reference {
+    background: #eaf1f8;
+    color: #597eaa;
+    border: 1px solid #c8dcea;
+    border-bottom: none;
+  }
+
+  .code-block-label.step {
+    background: #597eaa;
+    color: white;
+  }
+
+  pre.code-block {
+    background: #eaf1f8;
+    color: #1e3a52;
+    font-family: 'PT Mono', monospace;
+    font-size: 11pt;
+    border-radius: 0 10px 10px 10px;
+    padding: 16px 20px;
+    margin: 0;
+    overflow-x: auto;
+    line-height: 1.6;
+    box-shadow: inset 0 1px 4px rgba(89,126,170,0.1);
+    border: 1px solid #c8dcea;
+    white-space: pre-wrap;
+  }
+
+  code.inline {
+    background: #ddeaf5;
+    color: #2d5f8a;
+    font-family: 'PT Mono', monospace;
+    font-size: 10.5pt;
+    padding: 2px 7px;
+    border-radius: 5px;
+  }
+</style>
+</head><body><div class="page-header">
+<h1>magic methods</h1>
+</div>
+<div class="example-card" style="border-left-color: #597eaa; background: #ffffff;">
+<div class="example-badge" style="background: #597eaa;">DIE (not dice)</div>
+<ul>
+<li>Create a class to represent one Die. <br>The initializer should allow you to specify how many sides the die has.</li>
+<li>Add an instance attribute to store the die's current face value.<br>This value is not provided when initialized.</li>
+<li>Create an instance function <strong>value( )</strong> that returns the current face value of the die.</li>
+<li>Create an instance function <strong>roll( )</strong> that simulates rolling the die to set a random value based on the number of sides. <br>Hint ... where do you store this value?</li>
+<li>Code the following instance functions. <br>These instance methods allow comparison between two dice. <br>__eq__ <br>__ne__ <br>__lt__ <br>__gt__ <br>__le__ <br>__ge__ <br><br></li>
+<li>Try out your Die class with the following Dice game called <br><a href="high_low_game.py?isCourseFile=true" target="_blank" rel="noopener">High-Low Game</a><br>Identify where the objects are instantiated. <br>Identify where the magic methods are used.</li>
+</ul>
+</div>
+<div class="example-card" style="border-left-color: #46a661; background: #f2fbf5;">
+<div class="example-badge" style="background: #46a661;">car</div>
+<ul>
+<li>Create a instance functions to return each of the instance attributes.</li>
+<li>Code an instance function to decrease the price based on a percentage.</li>
+<li>Code the __str__ and __repr__ functions <br>to return appropriate strings based on the lesson examples.</li>
+<li>Code the comparison functions. <br>Base the comparison on a combination of the price and mileage. <br><br></li>
+<li>In an 'application program', using the data below, <br>generate a list of Car objects.</li>
+<li>Test your comparison functions between random selections from the list.</li>
+<li>Test your comparison functions by sorting the list.</li>
+<li>Test your __repr__ and __str__ functions by printing the list of Car objects as a list and as each object.</li>
+</ul>
+<div class="code-block-wrap">
+<div class="code-block-label step">Add to your CAR OBJECT file</div>
+<pre class="code-block">class Car:
+    def __init__(self, make, model, colour, price, mileage):
+        self._make = make
+        self._model = model
+        self._colour = colour
+        self._price = price
+        self._mileage = mileage</pre>
+</div>
+<br>
+<div class="code-block-wrap">
+<div class="code-block-label step">Add to your APPLICATION file</div>
+<pre class="code-block">random_car_info = [['Toyota', 'Camry', 'blue', 25000, 15000], ['Honda', 'Accord', 'red', 28000, 12000], ['Ford', 'Mustang', 'black', 35000, 8000], ['Chevrolet', 'Malibu', 'silver', 27000, 20000], ['Nissan', 'Altima', 'white', 26000, 18000], ['Tesla', 'Model 3', 'grey', 50000, 5000], ['Subaru', 'Outback', 'green', 30000, 15000], ['Kia', 'Soul', 'orange', 22000, 25000], ['Mazda', 'CX-5', 'brown', 32000, 10000], ['Hyundai', 'Tucson', 'purple', 28000, 12000]]</pre>
+</div>
+</div></body></html>
